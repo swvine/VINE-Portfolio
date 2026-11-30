@@ -1,0 +1,66 @@
+/* Peer review refinements — loaded after styles.css */
+.peer-hero { 
+    background-image: linear-gradient(rgba(8, 25, 20, .88), rgba(8, 25, 20, .88)), url("../imgs/vine-botanical.jpeg"); 
+    background-size: cover; 
+    background-position: center; 
+    color: #fff8e8; 
+}
+#home.peer-hero h1 {
+    color: #fff8e8;
+}
+.vine-intro-art::after { 
+    background: rgba(0,0,0,.56); 
+}
+.vine-intro-brand { 
+    background: rgba(8,13,13,.35); 
+    border-radius: 12px; 
+}
+.peer-credits { 
+    max-width: 850px; 
+    margin: 2rem auto; 
+    padding: 1.5rem; 
+}
+@media (max-width: 1439px) 
+{ .living-vine { 
+    width: 32px; 
+    left: 0; 
+    pointer-events: 
+    none; 
+} 
+}
+@media (max-width: 1023px) 
+{ .living-vine { 
+    width: 16px; 
+    left: 0; 
+} 
+body:has(.living-vine) main 
+{ 
+    padding-left: max(24px, 3vw); 
+} 
+}
+@media (max-width: 767px) 
+{ .living-vine { 
+    width: 10px; } 
+}
+@media (max-width: 479px) 
+{ .living-vine { 
+    width: 6px; 
+} 
+}
+.living-vine svg { 
+    width: 100%; 
+}
+@media (prefers-reduced-motion: no-preference) 
+{ .peer-hero h1 { 
+    animation: peer-heading-in .65s ease-out both; 
+} 
+}
+@keyframes peer-heading-in { 
+    from { 
+        opacity: 0; 
+        transform: translateY(8px); 
+    } to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    } 
+}

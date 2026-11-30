@@ -7,6 +7,7 @@
   <meta name="description" content="The professional and creative portfolio of Shantell Vine.">
   <title>VINE | Design • Technology • Creativity</title>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/peer-review.css">
 
 </head>
 <body>
@@ -52,7 +53,7 @@
 
   <!-- Homepage Introduction -->
   <main>
-    <section id="home">
+    <section id="home" class="peer-hero">
       <h1>Shantell Vine</h1>
       <p>Design • Technology • Creativity</p>
       <p>
@@ -158,7 +159,7 @@
 
     const introTimer = window.setTimeout(
       closeIntro,
-      reducedMotion ? 0 : 4000
+      reducedMotion ? 0 : 3000
     );
 
     skipButton.addEventListener("click", () => {
